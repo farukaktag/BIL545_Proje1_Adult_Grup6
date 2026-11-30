@@ -42,7 +42,7 @@ Veri depoda yoktur. Defter dosyaları doğrudan UCI'den okur; erişilemezse ayn�
 
 - [BIL545_Proje1_GelirAdillik.ipynb](proje1/BIL545_Proje1_GelirAdillik.ipynb)
 - [Google Colab'da aç](https://colab.research.google.com/github/ozlembid/BIL545_Proje1_Adult_Grup6/blob/main/proje1/BIL545_Proje1_GelirAdillik.ipynb)
-
+  
 ### Bölüm 1 — Veri, ön işleme ve veri sızıntısı
 
 - Veri künyesi, keşifsel veri analizi, ölçüm ölçekleri, yinelenen kayıtlar ve şüpheli öznitelikler (`fnlwgt`, `capital_gain/loss`, `relationship`).
@@ -137,6 +137,9 @@ Nadir öncüller (destek < %5) yüksek lift'e rağmen düşük Kulczynski alır.
 ## GitHub deposu
 
 Proje [ozlembid/BIL545_Proje1_Adult_Grup6](https://github.com/ozlembid/BIL545_Proje1_Adult_Grup6) deposunda yürütülmüştür. Nihai teslim için yukarıda bağlantısı verilen tek bütünleşik notebook esas alınır; ham veri ve notebook'un ürettiği dosyalar depoda yer almaz.
+
+## Google Drive ve Video
+https://drive.google.com/drive/folders/1Vyc1--OSomTwmxWEQzHGG1NVaY-0TBYL?usp=sharing
 
 ## Sınırlılıklar
 
